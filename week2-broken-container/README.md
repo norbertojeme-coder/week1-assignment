@@ -39,7 +39,7 @@ Things I investigated and ruled out:
 - The warning that the image is `linux/amd64` while the host is `arm64`. It is only a warning, and the container ran correctly.
 - The `Command "seed" not found` message in the backend logs. The startup script reports that it is continuing, and it did not stop the app.
 
-Final state: all three services up, postgres healthy, backend ready, and `/health` returns 200 (`b-final-ps.png`, `b-final-logs.png`, `b-final-browser.png`).
+Final state: all three services up, postgres healthy, backend ready, and `/health` returns 200 (`b4-final-ps.png`, `b4-final-logs.png`, `b4-final-browser.png`).
 
 The submitted `docker-compose.yml` reads `POSTGRES_PASSWORD`, `JWT_SECRET` and `COOKIE_SECRET` from environment variables (`${...}`) instead of containing the values.
 
